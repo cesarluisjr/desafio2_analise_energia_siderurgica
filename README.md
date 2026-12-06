@@ -1,6 +1,6 @@
 # Desafio 02 — Análise Exploratória do Consumo de Energia na Indústria Siderúrgica
 
-**Aluno:** [Cesar Luis C. S. Junior]
+**Aluno:** Cesar Luis C. S. Junior
 
 ## Sobre o projeto
 Análise exploratória completa em Python utilizando a base pública **Steel Industry Energy Consumption** (35.040 registros de medições a cada 15 minutos ao longo de 2018), investigando padrões de consumo elétrico, eficiência energética e diferença de demanda entre dias úteis e finais de semana.

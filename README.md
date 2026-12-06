@@ -18,12 +18,5 @@ Análise exploratória completa em Python utilizando a base pública **Steel Ind
 ## Arquivos do repositório
 - `analise_energia_siderurgica.ipynb`: notebook com a análise completa, comentada e executada
 - `dados/Steel_industry_data.csv`: base original, sem alterações
+- `dados/Steel_industry_data_tratado.csv`: base tratada
 - `requirements.txt`: bibliotecas necessárias para reproduzir a análise
-
-## Como rodar localmente
-1. Clone ou baixe este repositório.
-2. Instale as dependências:
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. Abra o notebook `analise_energia_siderurgica.ipynb` no VS Code ou Jupyter Lab (mantendo a pasta `dados/` no mesmo diretório) e execute **Reiniciar e executar tudo**.
